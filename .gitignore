@@ -76,6 +76,7 @@ yarn-error.log*
 # 5. SISTEM OPERASI & EDITOR (LINTAS DEVICE: WINDOWS, MAC, LINUX)
 # ==============================================================================
 .DS_Store
+**/.DS_Store
 Thumbs.db
 desktop.ini
 *.swp
