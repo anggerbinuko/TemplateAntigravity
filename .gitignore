@@ -1,0 +1,87 @@
+# ==============================================================================
+# 1. KONFIGURASI MULTI-AGENT ANTIGRAVITY (WAJIB TER-TRACK UNTUK PINDAH DEVICE)
+# ==============================================================================
+# Pastikan file definisi agen permanen TIDAK diabaikan
+!.agent/
+!.agent/agents/
+!AGENTS.md
+!README.md
+
+# Abaikan file cache sesi, log lokal, atau state sementara bawaan IDE/Antigravity
+.agent/cache/
+.agent/logs/
+.agent/tmp/
+.agent/*.log
+.agent/session*
+
+# ==============================================================================
+# 2. DATA & DATASET (FOLDER data/)
+# ==============================================================================
+# Abaikan dataset mentah/hasil eksperimen berukuran besar agar Git tetap ringan
+data/*.csv
+data/*.parquet
+data/*.jsonl
+data/*.sqlite
+data/*.db
+data/raw/
+data/temp/
+
+# Tetap simpan struktur folder, skema data, dan sample kecil untuk referensi
+!data/.gitkeep
+!data/schema.*
+!data/sample*
+
+# ==============================================================================
+# 3. PUBLIKASI ILMIAH & LATEX (FOLDER publications/)
+# ==============================================================================
+# Abaikan file build/kompilasi sementara LaTeX (cukup simpan .tex/.md dan hasil akhir)
+publications/*.aux
+publications/*.bbl
+publications/*.blg
+publications/*.log
+publications/*.out
+publications/*.toc
+publications/*.synctex.gz
+publications/*.fdb_latexmk
+publications/*.fls
+
+# ==============================================================================
+# 4. ENVIRONMENT, DEPENDENCIES & BUILD APLIKASI (FOLDER app/)
+# ==============================================================================
+# Rahasia & Environment Variables (JANGAN PERNAH di-commit)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Node.js / Web
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+npm-debug.log*
+yarn-error.log*
+
+# ==============================================================================
+# 5. SISTEM OPERASI & EDITOR (LINTAS DEVICE: WINDOWS, MAC, LINUX)
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
