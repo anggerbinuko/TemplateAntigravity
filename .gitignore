@@ -1,11 +1,15 @@
 # ==============================================================================
 # 1. KONFIGURASI MULTI-AGENT ANTIGRAVITY (WAJIB TER-TRACK UNTUK PINDAH DEVICE)
 # ==============================================================================
-# Pastikan file definisi agen permanen TIDAK diabaikan
+# Pastikan file definisi agen, skill, dan dokumen inti template TIDAK diabaikan
 !.agent/
 !.agent/agents/
+!.agent/skills/
 !AGENTS.md
 !README.md
+!ARCHITECTURE.md
+!PLAN.md
+!PROGRESS.md
 
 # Abaikan file cache sesi, log lokal, atau state sementara bawaan IDE/Antigravity
 .agent/cache/
